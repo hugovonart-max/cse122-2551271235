@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  background: #f6e9ec;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.khung-km {
+  width: 860px;
+  max-width: 100%;
+  background: #FFFFFF;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.khung-km header {
+  background: #C8102E;
+  color: #FFFFFF;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 14px;
+  text-align: center;
+}
+
+.dai-phu {
+  background: #FBE3E8;
+  color: #C8102E;
+  font-weight: 700;
+  padding: 7px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.luoi-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  gap: 22px;
+  padding: 22px 26px 28px;
+}
+
+.vach-ngan {
+  background: #e5c8ce;
+}
+
+.khung-km h2 {
+  color: #C8102E;
+  font-size: 15px;
+  margin: 0 0 8px;
+}
+
+.khung-km ul {
+  margin: 0 0 18px;
+  padding-left: 20px;
+  line-height: 1.7;
+  color: #3d2b30;
+  font-size: 14px;
+}
+
+.anh-san-pham {
+  float: right;
+  width: 150px;
+  border-radius: 6px;
+  margin: 0 0 10px 14px;
+}
+
+.cot-trai::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+@media (max-width: 680px) {
+  .luoi-2-cot {
+    grid-template-columns: 1fr;
+  }
+
+  .vach-ngan {
+    height: 1px;
+    width: 100%;
+  }
+}
