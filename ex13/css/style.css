@@ -1,0 +1,105 @@
+:root {
+  --bg-page: #eceff3;
+  --bg-clock: #000000;
+  --bg-card: #FFFFFF;
+  --color-greeting: #b91c1c;
+  --shadow-clock: 0 14px 32px rgba(0, 0, 0, 0.25);
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  background-color: var(--bg-page);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.khung-ung-dung {
+  width: 540px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.khung-dong-ho {
+  width: 100%;
+  background-color: #000000;
+  border-radius: 16px;
+  padding: 36px 24px;
+  box-shadow: var(--shadow-clock);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.man-hinh-led {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.man-hinh-led img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+  transition: opacity 0.15s ease;
+}
+
+.hai-cham {
+  animation: nhapNhay 1s steps(2, start) infinite;
+}
+
+@keyframes nhapNhay {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0.25;
+  }
+}
+
+.the-loi-chao {
+  width: 88%;
+  background-color: var(--bg-card);
+  border-radius: 16px;
+  padding: 22px 28px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+
+.loi-chao {
+  color: var(--color-greeting);
+  font-size: 38px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+@media (max-width: 480px) {
+  .man-hinh-led {
+    gap: 4px;
+  }
+
+  .man-hinh-led img {
+    width: 34px;
+  }
+
+  .man-hinh-led img.hai-cham {
+    width: 16px;
+  }
+
+  .loi-chao {
+    font-size: 28px;
+  }
+}
