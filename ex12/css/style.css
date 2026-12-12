@@ -1,0 +1,152 @@
+:root {
+  --color-red: #C62828;
+  --color-blue: #1565C0;
+  --color-border: #cccccc;
+  --color-surface: #FFFFFF;
+  --color-card-bg: rgba(255, 255, 255, 0.94);
+  --color-btn-bg: #455a64;
+  --color-btn-hover: #37474f;
+  --color-text: #1f2937;
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--color-text);
+  background-color: #f3f6fa;
+  background-image: url("../images/Nen.gif");
+  background-repeat: repeat;
+}
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  background: var(--color-card-bg);
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+}
+
+.to-lich {
+  border: 1px solid #ccc;
+  background: #FFFFFF;
+  border-radius: 8px;
+  padding: 26px 20px;
+  text-align: center;
+}
+
+.to-lich .nam {
+  color: var(--color-red);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.to-lich .thang {
+  color: var(--color-blue);
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.to-lich .ngay {
+  color: var(--color-red);
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.to-lich .thu {
+  color: var(--color-blue);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.chao {
+  color: var(--color-red);
+  font-size: 17px;
+  font-style: italic;
+  margin: 16px 0;
+  text-align: center;
+}
+
+#form-lich {
+  border: 2px solid var(--color-blue);
+  border-radius: 8px;
+  padding: 14px 12px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nhom-nhap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.nhom-nhap label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.nhom-nhap input {
+  width: 74px;
+  padding: 6px 8px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  text-align: center;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nhom-nhap input:focus {
+  outline: none;
+  border-color: var(--color-blue);
+  box-shadow: 0 0 0 3px rgba(21, 101, 192, 0.15);
+}
+
+.nut-in {
+  padding: 9px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--color-btn-bg);
+  color: var(--color-surface);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.nut-in:hover {
+  background-color: var(--color-btn-hover);
+}
+
+.nut-in:active {
+  transform: scale(0.98);
+}
+
+.thong-bao-loi {
+  margin-top: 10px;
+  color: var(--color-red);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 13px;
+  text-align: center;
+}
