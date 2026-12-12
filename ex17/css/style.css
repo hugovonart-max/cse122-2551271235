@@ -1,0 +1,151 @@
+:root {
+  --bg-page: #fff7ed;
+  --bg-card: #FFFFFF;
+  --border-card: #fed7aa;
+  --border-input: #d1d5db;
+  --color-primary: #c2410c;
+  --color-primary-hover: #9a3412;
+  --color-error: #dc2626;
+  --bg-error: #fef2f2;
+  --color-success: #16a34a;
+  --bg-success: #ffffff;
+  --color-text: #1f2937;
+  --color-muted: #6b7280;
+  --shadow-card: 0 12px 30px rgba(194, 65, 12, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #fff7ed;
+  color: var(--color-text);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 16px;
+}
+
+.khung-trang {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+form.the-dk {
+  width: 560px;
+  max-width: 100%;
+  background-color: #FFFFFF;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  padding: 28px 30px;
+  box-shadow: var(--shadow-card);
+}
+
+.tieu-de-bieu-mau {
+  margin-bottom: 22px;
+}
+
+.tieu-de-bieu-mau h1 {
+  color: var(--color-primary);
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.tieu-de-bieu-mau p {
+  color: var(--color-muted);
+  font-size: 14.5px;
+}
+
+.nhom-truong {
+  margin-bottom: 16px;
+}
+
+.nhom-truong label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 6px;
+}
+
+.nhom-truong input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 2px solid var(--border-input);
+  border-radius: 8px;
+  font-size: 15px;
+  color: var(--color-text);
+  background-color: var(--bg-card);
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nhom-truong input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.12);
+}
+
+input.loi {
+  border: 2px solid #dc2626;
+  background-color: #fef2f2;
+}
+
+input.ok {
+  border: 2px solid #16a34a;
+  background-color: #ffffff;
+}
+
+.tb {
+  min-height: 20px;
+  margin-top: 5px;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.tb.loi {
+  color: #dc2626;
+}
+
+.tb.ok {
+  color: #16a34a;
+}
+
+button[type="submit"] {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 18px;
+  background-color: #c2410c;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: var(--color-primary-hover);
+}
+
+button[type="submit"]:active {
+  transform: scale(0.99);
+}
+
+.ket-qua-dang-ky {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background-color: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #15803d;
+  font-size: 14.5px;
+  font-weight: 600;
+  text-align: center;
+}
