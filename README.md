@@ -1,12 +1,12 @@
 # CSE122 — Thực Hành Lập Trình Web (2551271235)
 
-Kho lưu trữ bài tập thực hành học phần **Lập trình Web (CSE122)**, được tổ chức chuẩn hóa theo quy chuẩn nộp bài trên hệ thống **KTZSmartLMS**.
+Kho lưu trữ bài tập thực hành học phần **Phát triển ứng dụng Web cơ bản (CSE122)**, được tổ chức chuẩn hóa theo quy chuẩn nộp bài trên hệ thống **KTZSmartLMS**.
 
 ---
 
 ## 1. Giới thiệu (Description)
 
-Dự án bao gồm hệ thống các bài thực hành từ cơ bản đến nâng cao về **HTML5**, **JavaScript tương tác (DOM, Events, Timers, Form Validation)** và **CSS3 Hiện Đại (CSS Grid, Grid Template Areas, Multi-column Layout, CSS3 & SVG Filters)**.
+Dự án bao gồm hệ thống các bài thực hành từ cơ bản đến nâng cao về **HTML5**, **JavaScript tương tác (DOM, Events, Timers, Form Validation)**, **CSS3 Hiện Đại (CSS Grid, Grid Template Areas, Custom Properties, Filters, Transitions)** và **Bootstrap 6 Responsive UI**.
 
 Mỗi bài tập được đặt độc lập trong một thư mục `exNN/` tuân thủ nghiêm ngặt cấu trúc chuẩn:
 - `index.html`: Cấu trúc ngữ nghĩa HTML5 (`lang="vi"`, hỗ trợ trợ năng `aria-*`).
@@ -16,7 +16,7 @@ Mỗi bài tập được đặt độc lập trong một thư mục `exNN/` tu�
 
 ---
 
-## 2. Danh mục bài tập nổi bật (Project Structure)
+## 2. Danh mục bài tập theo chương (Project Structure)
 
 ### Chương 2 — Lập trình tương tác với JavaScript (`ex12` – `ex17`)
 
@@ -29,14 +29,23 @@ Mỗi bài tập được đặt độc lập trong một thư mục `exNN/` tu�
 | `ex16` | **Quản lý việc cần làm (To-do List)** | Quản lý mảng trạng thái công việc, thêm/xóa/đánh dấu hoàn thành (`done`) và bộ đếm tự động. |
 | `ex17` | **Kiểm tra dữ liệu biểu mẫu** | Client-side Form Validation thời gian thực (`input` & `submit`), Regex Email và đối chiếu mật khẩu. |
 
-### Chương 3 — CSS3 Hiện Đại: Bố cục & Hiệu ứng nâng cao (`ex18` – `ex21`)
+### Chương 3 — CSS3 Hiện Đại: Bố cục & Hiệu ứng nâng cao (`ex18` – `ex24`)
 
 | Thư mục | Bài tập | Kỹ thuật trọng tâm |
 | :--- | :--- | :--- |
 | `ex18` | **Bài viết “Bông điên điển”** | Bố cục báo chí `grid-template-columns: 2fr 1fr`, chữ rơi `p:first-of-type::first-letter`, danh sách `<aside>` 2 cột (`columns: 2`). |
 | `ex19` | **Địa danh “Mũi Né”** | Bố cục 2 cột `300px 1fr`, tiêu đề đổ bóng nổi khối (`text-shadow`), hộp nội dung viền nét đứt (`2px dashed`). |
 | `ex20` | **Phòng thí nghiệm hiệu ứng ảnh** | 13 hiệu ứng `CSS3 Filter`, `Transform` (`scaleX`/`scaleY`), bộ lọc `<svg><filter id="song">` và chữ ánh kim `background-clip: text`. |
-| `ex21` | **Cổng thông tin 4 vùng** | Bản đồ vùng `grid-template-areas: "banner banner banner" "menu main qc"` và quy tắc `@media` đáp ứng 1 cột trên thiết bị di động. |
+| `ex21` | **Cổng thông tin 4 vùng** | Bản đồ vùng `grid-template-areas: "banner banner banner" "menu main qc"` và quy tắc `@media` đáp ứng 1 cột. |
+| `ex22` | **Giao diện Sáng / Tối (Dark/Light)** | Hệ thống biến màu `:root` & `body.toi`, công tắc gạt `.cong-gat` điều khiển bằng JavaScript kèm `transition` mượt. |
+| `ex23` | **Thư viện ảnh Hover Zoom** | Lưới 3 cột, cắt tràn `overflow: hidden`, phóng to `.o-anh:hover img { transform: scale(1.12); }` và lớp phủ gradient đáy. |
+| `ex24` | **Bảng giá dịch vụ 3 gói (Pricing)** | CSS thuần `repeat(3, 1fr)`, thẻ Flexbox đồng chiều cao, làm nổi bật `.plan.hot` với `translateY(-10px)` và responsive `≤ 768px`. |
+
+### Chương 4 — Thiết kế giao diện Responsive với Bootstrap 6 (`ex25`)
+
+| Thư mục | Bài tập | Kỹ thuật trọng tâm |
+| :--- | :--- | :--- |
+| `ex25` | **Trang du lịch Navbar & Grid** | Bootstrap `6.0.0-alpha.2` (ES Module), Navbar co giãn với `<dialog class="drawer drawer-end">`, Hero tiện ích và lưới `row g-7` + `md:col-4`. |
 
 ---
 
@@ -47,7 +56,7 @@ Mỗi bài tập được đặt độc lập trong một thư mục `exNN/` tu�
    git clone https://github.com/hugovonart-max/cse122-2551271235.git
    cd cse122-2551271235
    ```
-2. Mở trực tiếp tệp `index.html` trong thư mục bài tập bất kỳ (ví dụ `ex18/index.html` – `ex21/index.html`) bằng trình duyệt hiện đại hoặc tiện ích **Live Server** trên VS Code.
+2. Mở trực tiếp tệp `index.html` trong thư mục bài tập bất kỳ (ví dụ `ex22/index.html` – `ex25/index.html`) bằng trình duyệt hiện đại hoặc tiện ích **Live Server** trên VS Code.
 
 ---
 
