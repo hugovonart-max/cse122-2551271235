@@ -1,0 +1,33 @@
+'use strict';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const frmClb = document.getElementById('frmClb');
+  const ketQua = document.getElementById('ketQua');
+
+  if (!frmClb || !ketQua) {
+    return;
+  }
+
+  frmClb.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    if (!frmClb.checkValidity()) {
+      frmClb.reportValidity();
+      return;
+    }
+
+    const hoTen = document.getElementById('hoTen').value.trim();
+    const maSv = document.getElementById('maSv').value.trim();
+    const lop = document.getElementById('lop').value;
+    const kyNangInput = frmClb.querySelector('input[name="kn"]:checked');
+    const kyNang = kyNangInput ? kyNangInput.value : '';
+
+    ketQua.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
+    ketQua.classList.remove('d-none');
+  });
+
+  frmClb.addEventListener('reset', () => {
+    ketQua.classList.add('d-none');
+    ketQua.textContent = '';
+  });
+});
