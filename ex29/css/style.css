@@ -1,0 +1,19 @@
+:root {
+  --table-min-width: 600px;
+}
+
+.table {
+  min-width: var(--table-min-width);
+}
+
+@media (max-width: 575.98px) {
+  .card-body {
+    padding: 1rem;
+  }
+
+  .table-header-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+}
