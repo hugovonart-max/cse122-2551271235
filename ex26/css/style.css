@@ -1,0 +1,27 @@
+:root {
+  --club-card-max-width: 720px;
+}
+
+.club-card {
+  max-width: var(--club-card-max-width);
+}
+
+select.form-control {
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+select.form-control::picker-icon {
+  display: none;
+}
+
+@media (max-width: 575.98px) {
+  body {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  .club-card .card-body {
+    padding: 1rem;
+  }
+}
