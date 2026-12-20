@@ -41,11 +41,16 @@ Mỗi bài tập được đặt độc lập trong một thư mục `exNN/` tu�
 | `ex23` | **Thư viện ảnh Hover Zoom** | Lưới 3 cột, cắt tràn `overflow: hidden`, phóng to `.o-anh:hover img { transform: scale(1.12); }` và lớp phủ gradient đáy. |
 | `ex24` | **Bảng giá dịch vụ 3 gói (Pricing)** | CSS thuần `repeat(3, 1fr)`, thẻ Flexbox đồng chiều cao, làm nổi bật `.plan.hot` với `translateY(-10px)` và responsive `≤ 768px`. |
 
-### Chương 4 — Thiết kế giao diện Responsive với Bootstrap 6 (`ex25`)
+### Chương 4 — Thiết kế giao diện Responsive với Bootstrap 6 (`ex25` – `ex30`)
 
 | Thư mục | Bài tập | Kỹ thuật trọng tâm |
 | :--- | :--- | :--- |
 | `ex25` | **Trang du lịch Navbar & Grid** | Bootstrap `6.0.0-alpha.2` (ES Module), Navbar co giãn với `<dialog class="drawer drawer-end">`, Hero tiện ích và lưới `row g-7` + `md:col-4`. |
+| `ex26` | **Form đăng ký CLB Lập trình Web** | Lưới biểu mẫu `form.row.g-5` + `md:col-6`, trường `.form-field`, `<select class="form-control">`, `.radio` / `.check`, `data-bs-validate` và xử lý `.alert.theme-success` bằng JavaScript. |
+| `ex27` | **Trang sản phẩm du lịch (Card, Dialog & Accordion)** | Lưới thẻ `sm:col-6 lg:col-4`, hộp thoại `<dialog class="dialog">` cập nhật động qua sự kiện `show.bs.dialog` và Accordion native `<details name="ac">`. |
+| `ex28` | **Trình chiếu ảnh Carousel & Tabs** | `div.carousel.carousel-overlay.slide` kèm chú thích định vị tuyệt đối, thanh `.carousel-overlay-controls` và `ul.nav.nav-pills` + `.tab-content`. |
+| `ex29` | **Bảng dữ liệu sinh viên & Phân trang** | Bảng đáp ứng `.table-responsive`, `<thead data-bs-theme="dark">`, huy hiệu `.badge.theme-*` và thanh phân trang `.pagination` tương tác chuyển trang. |
+| `ex30` | **Bảng điều khiển quản trị Admin Dashboard** | Khung toàn màn hình `.container-fluid.px-0 > .row.g-0.min-vh-100`, sidebar cố định `230px` (`.bg-inverse`), 4 thẻ KPI kèm `.progress` và `.list-group-flush`. |
 
 ---
 
@@ -56,7 +61,7 @@ Mỗi bài tập được đặt độc lập trong một thư mục `exNN/` tu�
    git clone https://github.com/hugovonart-max/cse122-2551271235.git
    cd cse122-2551271235
    ```
-2. Mở trực tiếp tệp `index.html` trong thư mục bài tập bất kỳ (ví dụ `ex22/index.html` – `ex25/index.html`) bằng trình duyệt hiện đại hoặc tiện ích **Live Server** trên VS Code.
+2. Mở trực tiếp tệp `index.html` trong thư mục bài tập bất kỳ (ví dụ `ex22/index.html` – `ex30/index.html`) bằng trình duyệt hiện đại hoặc tiện ích **Live Server** trên VS Code.
 
 ---
 
